@@ -1,0 +1,16 @@
+{
+  "name": "hostelease",
+  "version": "1.0.0",
+  "description": "A full-stack MERN web application where **wardens allocate hostel rooms** and **students raise and track maintenance complaints**.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

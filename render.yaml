@@ -1,0 +1,22 @@
+# Optional Render Blueprint. In Render: New + -> Blueprint -> pick this repo.
+# Secrets (sync: false) are asked for in the dashboard, they are never stored in git.
+services:
+  - type: web
+    name: hostelease-api
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    plan: free
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: JWT_EXPIRES_IN
+        value: 7d
+      - key: MONGO_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CLIENT_URL
+        sync: false
